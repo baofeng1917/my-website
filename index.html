@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>私人档案馆 | Personal Archive</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #15171b;
+  color: #e8e5dc;
+  font-family: Georgia, "Noto Serif SC", serif;
+  line-height: 1.8;
+}
+a { color: inherit; text-decoration: none; }
+header {
+  padding: 20px 7%;
+  border-bottom: 1px solid #383a3e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-size: 19px; letter-spacing: 2px; }
+nav { display: flex; gap: 20px; font-size: 14px; }
+nav a { color: #aaa99f; }
+nav a:hover { color: #d5b77a; }
+.hero {
+  padding: 85px 8% 75px;
+  background: linear-gradient(120deg,#20252b,#15171b);
+  border-bottom: 1px solid #383a3e;
+}
+.eyebrow {
+  color: #c5a76b;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+h1 { font-size: clamp(34px,7vw,58px); line-height: 1.3; }
+.hero p { color: #aaa99f; max-width: 550px; }
+.container { max-width: 1050px; margin: auto; padding: 45px 7%; }
+.section-title {
+  font-size: 24px;
+  border-bottom: 1px solid #45464a;
+  padding-bottom: 12px;
+  margin-bottom: 25px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 16px;
+}
+.card {
+  background: #202329;
+  border: 1px solid #363940;
+  padding: 22px;
+  border-radius: 5px;
+  transition: .2s;
+}
+.card:hover { border-color: #c5a76b; transform: translateY(-3px); }
+.card small { color: #c5a76b; }
+.card h3 { margin: 10px 0; font-size: 19px; }
+.card p { color: #aaa99f; font-size: 14px; }
+.tag { color: #c5a76b; font-size: 12px; }
+.about {
+  background: #202329;
+  padding: 28px;
+  border-left: 3px solid #c5a76b;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #383a3e;
+  color: #777;
+  font-size: 12px;
+}
+@media(max-width:600px) {
+  header { align-items: flex-start; flex-direction: column; gap: 12px; }
+  nav { gap: 15px; flex-wrap: wrap; }
+  .hero { padding-top: 55px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">私人档案馆 / ARCHIVE</div>
+  <nav>
+    <a href="#home">首页</a>
+    <a href="#articles">文章</a>
+    <a href="#archive">资料</a>
+    <a href="#topics">专题</a>
+    <a href="#about">关于</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="eyebrow">PERSONAL DIGITAL ARCHIVE</div>
+  <h1>记录、保存与思考。</h1>
+  <p>
+    一个私人建立的数字档案空间。
+    在这里保存文章、历史资料、研究笔记与值得记录的思想。
+    让散落的信息拥有自己的位置。
+  </p>
+  <div class="tag">EST. 2026 · INDEPENDENT ARCHIVE</div>
+</section>
+
+<main class="container">
+
+<section id="articles">
+  <h2 class="section-title">近期文章 / ARTICLES</h2>
+  <div class="cards">
+    <article class="card">
+      <small>ESSAY · 01</small>
+      <h3>思想与历史</h3>
+      <p>在这里记录个人的思考、评论与阅读笔记。</p>
+      <span class="tag">待更新</span>
+    </article>
+    <article class="card">
+      <small>ESSAY · 02</small>
+      <h3>社会与政治</h3>
+      <p>有关社会结构、政治理论与现实问题的讨论。</p>
+      <span class="tag">待更新</span>
+    </article>
+    <article class="card">
+      <small>ESSAY · 03</small>
+      <h3>文学与创作</h3>
+      <p>保存小说、故事、创作记录与文学评论。</p>
+      <span class="tag">待更新</span>
+    </article>
+  </div>
+</section>
+
+<section id="archive" style="margin-top:65px">
+  <h2 class="section-title">资料档案 / ARCHIVES</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>历史资料</h3>
+      <p>历史事件、人物、时代背景与相关文献。</p>
+    </article>
+    <article class="card">
+      <h3>文献收藏</h3>
+      <p>书籍、文件、公开文献及研究材料。</p>
+    </article>
+    <article class="card">
+      <h3>图片与影像</h3>
+      <p>历史照片、影像资料及视觉档案。</p>
+    </article>
+  </div>
+</section>
+
+<section id="topics" style="margin-top:65px">
+  <h2 class="section-title">专题索引 / COLLECTIONS</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>20世纪历史</h3>
+      <p>围绕20世纪历史与国际关系建立的专题集合。</p>
+    </article>
+    <article class="card">
+      <h3>思想与理论</h3>
+      <p>政治思想、社会理论与哲学相关资料。</p>
+    </article>
+    <article class="card">
+      <h3>独立研究</h3>
+      <p>个人整理、分析与尚在进行的研究。</p>
+    </article>
+  </div>
+</section>
+
+<section id="about" style="margin-top:65px">
+  <h2 class="section-title">关于本站 / ABOUT</h2>
+  <div class="about">
+    <p>
+      这里是一个独立的个人数字档案馆。
+      它用于保存文章、资料、研究记录与个人思考。
+    </p>
+    <p>
+      档案的意义不仅在于保存过去，
+      也在于为未来的阅读与思考留下线索。
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  PERSONAL DIGITAL ARCHIVE · 2026
+  <br>
+  A SMALL PLACE FOR RECORDS AND THOUGHTS.
+</footer>
+
+</body>
+</html>
